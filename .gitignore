@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Runtime files created by the game
+*.db
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
